@@ -1,0 +1,20 @@
+CRM
+│
+├── index.html
+├── README.md
+│
+├── assets
+│   ├── css
+│   │   └── style.css
+│   │
+│   ├── js
+│   │   ├── app.js
+│   │   ├── router.js
+│   │   └── dashboard.js
+│   │
+│   └── images
+│
+├── pages
+│   └── dashboard.html
+│
+└── backend
